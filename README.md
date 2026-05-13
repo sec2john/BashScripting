@@ -4,7 +4,7 @@
 
 # Bash Scripting Profesional – Scripts del curso
 
-Repositorio oficial de scripts asociados al curso Bash Scripting Profesional de [Sec2John](https://sec2john.com/) en la academia [LionX Security](https://lionxsecurity.es/course/3/).
+Repositorio oficial de scripts asociados al curso Bash Scripting Profesional de [Sec2John](https://sec2john.com/).
 
 Aquí encontrarás un script por lección, diseñado para acompañar y reforzar los conceptos explicados en cada vídeo mediante ejemplos reales y ejecutables en sistemas Linux.
 
@@ -122,4 +122,7 @@ Bash Scripting Profesional es un curso orientado a perfiles técnicos que quiere
 * Escribir scripts robustos
 * Administrar sistemas Linux con criterio
 
-Si has llegado aquí desde fuera del curso y te interesa el enfoque, puedes encontrar más información en la academia [LionX Security](https://lionxsecurity.es/course/3/).
+Si has llegado aquí desde fuera del curso y te interesa el enfoque, puedes encontrar más información en las comunidades:
+
+📱 WhatsApp: https://chat.whatsapp.com/Dcxkva9NZRn2auJ4TIFM8W
+🎮 Discord: https://discord.gg/dKYeW5y9a2
